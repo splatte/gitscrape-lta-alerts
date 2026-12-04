@@ -3,6 +3,11 @@
   "value": {
     "Status": 1,
     "AffectedSegments": [],
-    "Message": []
+    "Message": [
+      {
+        "Content": "04/12/2026 11:20-Bus service 857 is delayed by up to 24 minutes due to an accident along CTE (towards AYE) after Ang Mo Kio Avenue 1.",
+        "CreatedDate": "2026-12-04 11:28:19"
+      }
+    ]
   }
 }
