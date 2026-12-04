@@ -5,8 +5,16 @@
     "AffectedSegments": [],
     "Message": [
       {
-        "Content": "04/12/2026 11:20-Bus service 857 is delayed by up to 24 minutes due to an accident along CTE (towards AYE) after Ang Mo Kio Avenue 1.",
-        "CreatedDate": "2026-12-04 11:28:19"
+        "Content": "04/12/2026 21:00-(Update) Bus services 182 and 182M have been diverted from Jalan Ahmad Ibrahim to ply along Tuas West Road and Tuas Link 4 in the Tuas Direction, due to heavy traffic entering Tuas Checkpoint. 5 bus stops skipped: BS 25249, BS 25259, BS 25269, BS 25411 & BS 25421.",
+        "CreatedDate": "2026-12-04 21:19:42"
+      },
+      {
+        "Content": "04/12/2026 21:00-Bus service 856 has been diverted due to heavy traffic along Woodlands Centre Road (towards Woodlands Checkpoint). 8 bus stops skipped: BS 46549, BS 46539, BS 46529, BS 46519, BS 46509, BS 46069, BS 46088 & BS 46111.",
+        "CreatedDate": "2026-12-04 21:17:51"
+      },
+      {
+        "Content": "04/12/2026 19:30-(Update) Bus services 170 and 170X have been diverted from Woodlands Road to ply along Woodlands Avenue 3 and Woodlands Centre Road in the Woodlands Direction, due to heavy traffic entering Woodlands Checkpoint. 4 bus stops skipped: BS 46021, BS 46031, BS 46041 & BS 46051.",
+        "CreatedDate": "2026-12-04 19:48:57"
       }
     ]
   }
